@@ -1,0 +1,1 @@
+export const parseISODate = (dateStr) => new Date(dateStr);
